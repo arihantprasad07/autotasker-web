@@ -1,7 +1,0 @@
-fastapi
-uvicorn
-jinja2
-langchain
-langchain-google-genai
-langchain-core
-pydantic
