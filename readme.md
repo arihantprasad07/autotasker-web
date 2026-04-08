@@ -12,3 +12,4 @@ executes, and validates user goals using a multi-agent architecture.
 - LangChain
 - Google Gemini API
 - Render Cloud Deployment
+
